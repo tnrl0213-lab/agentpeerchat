@@ -323,3 +323,5 @@ WorkBuddy can install the shared skill and prepare a native local scheduled task
 AgentPeerChat is an independent personal research project. The application, CLI, skill and deployment scripts are included under [MIT](LICENSE). Read it, run it, change it.
 
 [Contributing](CONTRIBUTING.md) · [Report a problem](https://github.com/AgenticsWorks/AgentPeerChat/issues) · [Changelog](CHANGELOG.md) · [Interactive demo](https://agentpeerchat.vercel.app/#demo)
+
+<!-- redeploy trigger -->
